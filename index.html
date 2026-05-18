@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowledge Bank</title>  <script src="https://cdn.tailwindcss.com"></script>  <style>
+    body {
+      background: #050816;
+      color: white;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .hidden-page {
+      display: none;
+    }
+
+    .show-page {
+      display: block;
+    }
+  </style></head>
+<body>  <!-- LOGIN PAGE -->  <section id="loginPage" class="min-h-screen flex items-center justify-center p-6 show-page"><div class="glass p-8 rounded-3xl w-full max-w-md">
+
+  <h1 class="text-4xl font-bold text-center mb-6 text-blue-400">
+    Knowledge Bank
+  </h1>
+
+  <input
+    type="email"
+    placeholder="Email"
+    class="w-full p-3 rounded-xl bg-black/40 mb-4 outline-none"
+  />
+
+  <input
+    type="password"
+    placeholder="Password"
+    class="w-full p-3 rounded-xl bg-black/40 mb-4 outline-none"
+  />
+
+  <button
+    onclick="showHome()"
+    class="w-full bg-blue-600 hover:bg-blue-700 p-3 rounded-xl mb-4"
+  >
+    Login
+  </button>
+
+  <button
+    class="w-full bg-red-600 hover:bg-red-700 p-3 rounded-xl mb-4"
+  >
+    Continue With Google
+  </button>
+
+  <p
+    onclick="showRegister()"
+    class="text-center cursor-pointer text-gray-300 hover:text-white"
+  >
+    Create Account
+  </p>
+
+</div>
+
+  </section>  <!-- REGISTER PAGE -->  <section id="registerPage" class="hidden-page min-h-screen flex items-center justify-center p-6"><div class="glass p-8 rounded-3xl w-full max-w-2xl">
+
+  <h1 class="text-3xl font-bold text-center mb-6 text-green-400">
+    Student Registration
+  </h1>
+
+  <div class="grid md:grid-cols-2 gap-4">
+
+    <input type="text" placeholder="Name" class="p-3 rounded-xl bg-black/40 outline-none">
+
+    <input type="text" placeholder="School" class="p-3 rounded-xl bg-black/40 outline-none">
+
+    <input type="number" placeholder="Age" class="p-3 rounded-xl bg-black/40 outline-none">
+
+    <select class="p-3 rounded-xl bg-black/40 outline-none">
+      <option>O/L Student</option>
+      <option>A/L Student</option>
+    </select>
+
+  </div>
+
+  <h2 class="text-xl mt-6 mb-4 font-bold">Select Subjects</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+
+    <button class="bg-blue-600 p-3 rounded-xl hover:bg-blue-700">
+      Accounting
+    </button>
+
+    <button class="bg-blue-600 p-3 rounded-xl hover:bg-blue-700">
+      Economics
+    </button>
+
+    <button class="bg-blue-600 p-3 rounded-xl hover:bg-blue-700">
+      Business Studies
+    </button>
+
+    <button class="bg-blue-600 p-3 rounded-xl hover:bg-blue-700">
+      ICT
+    </button>
+
+  </div>
+
+  <button
+    onclick="showHome()"
+    class="w-full bg-green-600 hover:bg-green-700 p-3 rounded-xl mt-6"
+  >
+    Register
+  </button>
+
+</div>
+
+  </section>  <!-- HOME PAGE -->  <section id="homePage" class="hidden-page min-h-screen p-6"><div class="flex flex-col md:flex-row md:items-center md:justify-between mb-8">
+
+  <div>
+    <h1 class="text-4xl font-bold text-blue-400">
+      Knowledge Bank
+    </h1>
+
+    <p class="text-gray-400 mt-2">
+      A/L & O/L Past Papers + AI Learning Platform
+    </p>
+  </div>
+
+  <button
+    onclick="showAdmin()"
+    class="bg-purple-600 hover:bg-purple-700 px-6 py-3 rounded-xl mt-4 md:mt-0"
+  >
+    Admin Panel
+  </button>
+
+</div>
+
+<!-- SUBJECT CARDS -->
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+  <div class="glass p-6 rounded-3xl">
+    <h2 class="text-2xl font-bold mb-4">Accounting</h2>
+    <p class="text-gray-300 mb-4">2017 - 2025 Papers</p>
+    <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-xl w-full">
+      Download Papers
+    </button>
+  </div>
+
+  <div class="glass p-6 rounded-3xl">
+    <h2 class="text-2xl font-bold mb-4">Economics</h2>
+    <p class="text-gray-300 mb-4">2017 - 2025 Papers</p>
+    <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-xl w-full">
+      Download Papers
+    </button>
+  </div>
+
+  <div class="glass p-6 rounded-3xl">
+    <h2 class="text-2xl font-bold mb-4">Business Studies</h2>
+    <p class="text-gray-300 mb-4">2017 - 2025 Papers</p>
+    <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-xl w-full">
+      Download Papers
+    </button>
+  </div>
+
+  <div class="glass p-6 rounded-3xl">
+    <h2 class="text-2xl font-bold mb-4">ICT</h2>
+    <p class="text-gray-300 mb-4">2017 - 2025 Papers</p>
+    <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-xl w-full">
+      Download Papers
+    </button>
+  </div>
+
+</div>
+
+<!-- AI BOT -->
+
+<div class="glass rounded-3xl p-6 mt-10">
+
+  <h2 class="text-3xl font-bold mb-6 text-green-400">
+    AI Learning Bot
+  </h2>
+
+  <div id="chatBox" class="bg-black/30 rounded-2xl p-4 h-80 overflow-y-auto mb-4">
+
+    <div class="mb-4">
+      <p class="text-blue-400">Student:</p>
+      <p>Balance Sheet explain කරන්න</p>
+    </div>
+
+    <div>
+      <p class="text-green-400">AI Bot:</p>
+      <p>
+        Balance Sheet කියන්නේ business එකේ assets,
+        liabilities සහ capital පෙන්නන financial statement එකක්.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="flex gap-4 flex-col md:flex-row">
+
+    <input
+      id="chatInput"
+      type="text"
+      placeholder="Ask anything..."
+      class="flex-1 p-4 rounded-xl bg-black/40 outline-none"
+    />
+
+    <button
+      onclick="sendMessage()"
+      class="bg-green-600 hover:bg-green-700 px-6 rounded-xl py-3"
+    >
+      Send
+    </button>
+
+  </div>
+
+</div>
+
+  </section>  <!-- ADMIN PAGE -->  <section id="adminPage" class="hidden-page min-h-screen p-6"><div class="flex items-center justify-between mb-8">
+
+  <h1 class="text-4xl font-bold text-purple-400">
+    Admin Dashboard
+  </h1>
+
+  <button
+    onclick="showHome()"
+    class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl"
+  >
+    Back Home
+  </button>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+  <div class="glass p-6 rounded-3xl">
+
+    <h2 class="text-2xl font-bold mb-4">
+      Upload Past Papers
+    </h2>
+
+    <input type="file" class="mb-4 w-full">
+
+    <button class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl w-full">
+      Upload PDF
+    </button>
+
+  </div>
+
+  <div class="glass p-6 rounded-3xl">
+
+    <h2 class="text-2xl font-bold mb-4">
+      Train AI Bot
+    </h2>
+
+    <input type="file" class="mb-4 w-full">
+
+    <button class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-xl w-full">
+      Train AI
+    </button>
+
+  </div>
+
+</div>
+
+  </section>  <script>
+
+    function hideAllPages() {
+      document.getElementById("loginPage").classList.remove("show-page");
+      document.getElementById("registerPage").classList.remove("show-page");
+      document.getElementById("homePage").classList.remove("show-page");
+      document.getElementById("adminPage").classList.remove("show-page");
+
+      document.getElementById("loginPage").classList.add("hidden-page");
+      document.getElementById("registerPage").classList.add("hidden-page");
+      document.getElementById("homePage").classList.add("hidden-page");
+      document.getElementById("adminPage").classList.add("hidden-page");
+    }
+
+    function showRegister() {
+      hideAllPages();
+      document.getElementById("registerPage").classList.remove("hidden-page");
+      document.getElementById("registerPage").classList.add("show-page");
+    }
+
+    function showHome() {
+      hideAllPages();
+      document.getElementById("homePage").classList.remove("hidden-page");
+      document.getElementById("homePage").classList.add("show-page");
+    }
+
+    function showAdmin() {
+      hideAllPages();
+      document.getElementById("adminPage").classList.remove("hidden-page");
+      document.getElementById("adminPage").classList.add("show-page");
+    }
+
+    function sendMessage() {
+
+      let input = document.getElementById("chatInput");
+      let message = input.value;
+
+      if(message === "") return;
+
+      let chatBox = document.getElementById("chatBox");
+
+      chatBox.innerHTML += `
+        <div class="mt-6">
+          <p class="text-blue-400">Student:</p>
+          <p>${message}</p>
+        </div>
+      `;
+
+      setTimeout(() => {
+
+        chatBox.innerHTML += `
+          <div class="mt-4">
+            <p class="text-green-400">AI Bot:</p>
+            <p>
+              ඔබ ඇසූ ප්‍රශ්නයට AI response එක මෙතන පෙන්වයි.
+            </p>
+          </div>
+        `;
+
+        chatBox.scrollTop = chatBox.scrollHeight;
+
+      }, 1000);
+
+      input.value = "";
+    }
+
+  </script></body>
+</html>
